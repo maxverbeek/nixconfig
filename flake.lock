@@ -801,11 +801,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795943624,
-        "narHash": "sha256-jdzurkIAXEHsj3/veCcFIrrRRhV8T2le5fvJprdNU0Y=",
+        "lastModified": 1796129440,
+        "narHash": "sha256-edSpmamCFtyhH7ecaUSFFemLq9BxTBj8Ut+27IoLCd0=",
         "ref": "refs/heads/main",
-        "rev": "f00bf44a37eb8214ae8b96089e9d0b12fb8b30a6",
-        "revCount": 546,
+        "rev": "17a9d5be6d1c9885a4410ef3373100fc1f1e5c28",
+        "revCount": 547,
         "type": "git",
         "url": "ssh://git@github.com/maxverbeek/stalker"
       },
