@@ -5,6 +5,17 @@ local disabled_ft = {
   latex = true,
 }
 
+-- Used by queries/yaml/injections.scm to scope injections to Backbone repos.
+vim.treesitter.query.add_predicate("backbone-repo?", function(_, _, source)
+  if type(source) ~= "number" then
+    return false
+  end
+  if vim.b[source].backbone_repo == nil then
+    vim.b[source].backbone_repo = vim.fs.root(source, "backbone.yaml") ~= nil
+  end
+  return vim.b[source].backbone_repo
+end, { force = true })
+
 vim.api.nvim_create_autocmd("FileType", {
   pattern = "*",
   callback = function(args)
