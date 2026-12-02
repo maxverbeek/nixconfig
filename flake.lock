@@ -43,11 +43,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795942436,
-        "narHash": "sha256-roExz7i2R7orlLhn0Y27Dia4E+Upg2K34E/OHxcdsjw=",
+        "lastModified": 1796213346,
+        "narHash": "sha256-nwLn+d0XZZQ5k1XPpXIqBIN32F1FZo7WdZ90QCYpMJY=",
         "ref": "refs/heads/master",
-        "rev": "077dd6ae5a1f7a8ad783073c02d1ec85c2bfdbcc",
-        "revCount": 110,
+        "rev": "e2c6d8caacda08dfa1f18de46624135e858def04",
+        "revCount": 111,
         "type": "git",
         "url": "ssh://git@github.com/maxverbeek/barbell"
       },
