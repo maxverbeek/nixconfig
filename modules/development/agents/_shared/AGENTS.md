@@ -6,7 +6,7 @@ so edits here take effect immediately, no rebuild.
 
 ## Environment
 
-- NixOS (`~/nixconfig`: a plain `default.nix` knot with a thin flake shim;
+- NixOS (`~/nixconfig`: a plain `default.nix` knot, no flake; inputs are tack pins in `.tack/`;
   sharded modules under `modules/<namespace>/<name>.nix`, see
   `modules/README.md`). No Home Manager: programs are nix-wrapper-modules
   wrappers (`my.pkgs.wrapped.*`) or plain NixOS options. Niri on Wayland.

@@ -1,8 +1,13 @@
 {
   nixos.system.vps =
-    { pkgs, ... }:
     {
-      # Plain git: nix shells out to it for the private git+ssh inputs. The
+      config,
+      pkgs,
+      my,
+      ...
+    }:
+    {
+      # Plain git: nix shells out to it for the private git+ssh pins. The
       # wrapped git carries max's config and hooks, which root has no use for.
       environment.systemPackages = [ pkgs.git ];
 
@@ -18,12 +23,34 @@
       zramSwap.enable = true;
       zramSwap.memoryPercent = 100;
 
-      # nixos-rebuild appends #$(hostname) to the flake ref.
       system.autoUpgrade = {
         enable = true;
-        flake = "github:maxverbeek/nixconfig";
+        # no channels to update
+        upgrade = false;
+        flags = [
+          "--file ${my.meta.vpsCheckout}"
+          "--attr hosts.${config.networking.hostName}"
+        ];
         dates = "04:00";
         allowReboot = true;
+      };
+
+      systemd.services.nixconfig-checkout = {
+        description = "Sync the nixconfig checkout to origin/master";
+        after = [ "network-online.target" ];
+        wants = [ "network-online.target" ];
+        path = [ pkgs.git ];
+        serviceConfig.Type = "oneshot";
+        script = ''
+          dir=${my.meta.vpsCheckout}
+          [ -d "$dir/.git" ] || git clone https://github.com/maxverbeek/nixconfig "$dir"
+          git -C "$dir" fetch origin master
+          git -C "$dir" reset --hard FETCH_HEAD
+        '';
+      };
+      systemd.services.nixos-upgrade = {
+        requires = [ "nixconfig-checkout.service" ];
+        after = [ "nixconfig-checkout.service" ];
       };
 
       # Serial console for the Hetzner web console.

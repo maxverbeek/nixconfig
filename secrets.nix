@@ -1,5 +1,5 @@
 # agenix recipient manifest, derived from secrets/default.nix. Only read by the
-# `agenix` CLI (edit/rekey time), never by the flake. Run agenix from the repo
+# `agenix` CLI (edit/rekey time), never by the config. Run agenix from the repo
 # root: `agenix -e secrets/<name>.age`.
 let
   keys = import ./publickeys.nix;

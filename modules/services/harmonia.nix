@@ -32,11 +32,13 @@
           pkgs.git
           pkgs.openssh
         ];
+        requires = [ "nixconfig-checkout.service" ];
+        after = [ "nixconfig-checkout.service" ];
         serviceConfig.Type = "oneshot";
         script = ''
           # the union of the hosts' my.cachePackages (modules/system/cache.nix)
-          nix build --refresh --keep-going --out-link /var/lib/prebuilt-cache \
-            "github:maxverbeek/nixconfig#cache"
+          nix-build ${my.meta.vpsCheckout} -A pkgs.cache --keep-going \
+            --out-link /var/lib/prebuilt-cache
         '';
       };
     };

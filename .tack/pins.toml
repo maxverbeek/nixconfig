@@ -1,0 +1,104 @@
+# tack pins: edit by hand or with tack add / rm / alias.
+# nix reads pins.lock.json; this file drives tack update.
+
+[shorturls]
+
+[all_follow]
+
+[groups.max]
+follows = { nixpkgs = "unstable" }
+
+# elephant loads its providers as Go plugins, which only load when built with
+# the exact toolchain elephant itself was built with. Everything here therefore
+# takes elephant from the one pin, and that pin's nixpkgs decides the Go.
+[groups.launcher]
+follows = { elephant = "elephant", nixpkgs = "nixpkgs" }
+
+[inputs]
+
+# nixpkgs
+
+[inputs.nixpkgs]
+url = "github:nixos/nixpkgs/nixos-26.05"
+
+[inputs.unstable]
+url = "github:nixos/nixpkgs/nixos-unstable"
+
+# system
+
+[inputs.agenix]
+url = "github:ryantm/agenix"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.disko]
+url = "github:nix-community/disko"
+follows = { nixpkgs = "nixpkgs" }
+
+[inputs.wrappers]
+url = "github:nix-community/nix-wrapper-modules"
+follows = { nixpkgs = "nixpkgs" }
+
+# programs
+
+[inputs.adw-catppuccin]
+url = "github:claymorwan/catppuccin"
+type = "fetch"
+
+# no nixpkgs follow: keeps its cachix binary cache usable
+[inputs.claude-code]
+url = "github:sadjow/claude-code-nix"
+
+# no nixpkgs follow: upstream needs ffmpeg_9, absent in nixos-26.05
+[inputs.zen-browser]
+url = "github:0xc000022070/zen-browser-flake"
+
+# launcher
+
+[inputs.launcher.elephant]
+url = "github:abenz1267/elephant"
+
+[inputs.launcher.elephant-gitlab]
+url = "github:maxverbeek/elephant-gitlab"
+
+# own nixpkgs, so walker.cachix.org can serve it
+[inputs.launcher.walker]
+url = "github:abenz1267/walker"
+follows = { elephant = "elephant" }
+
+# max
+
+[inputs.max.barbell]
+url = "git+ssh://git@github.com/maxverbeek/barbell"
+
+[inputs.max.breadhero]
+url = "git+ssh://git@github.com/maxverbeek/breadhero"
+
+[inputs.max.clankertyper]
+url = "git+ssh://git@github.com/maxverbeek/clankertyper"
+
+[inputs.max.conflucloner]
+url = "git+ssh://git@github.com/maxverbeek/conflucloner"
+
+[inputs.max.copd]
+url = "github:maxverbeek/copd"
+
+[inputs.max.feedbackers]
+url = "git+ssh://git@github.com/maxverbeek/feedbackers"
+
+[inputs.max.gitlab-reviewer]
+url = "github:maxverbeek/gitlab-reviewer"
+
+[inputs.max.huurhunter]
+url = "git+ssh://git@github.com/maxverbeek/huurhunter"
+
+[inputs.max.mictap]
+url = "git+ssh://git@github.com/maxverbeek/mictap"
+
+[inputs.max.stalker]
+url = "git+ssh://git@github.com/maxverbeek/stalker"
+
+[inputs.max.verklaarbaas]
+url = "git+ssh://git@github.com/maxverbeek/verklaarbaas"
+
+[inputs.max.xtee]
+url = "github:maxverbeek/xtee"

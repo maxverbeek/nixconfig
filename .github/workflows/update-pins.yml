@@ -1,4 +1,4 @@
-name: update-flake-lock
+name: update-pins
 
 on:
   schedule:
@@ -16,24 +16,26 @@ jobs:
 
       - uses: DeterminateSystems/nix-installer-action@main
 
-      # read access to private git+ssh inputs (feedbackers, breadhero)
+      # read access to private git+ssh pins (breadhero, huurhunter, ...)
       - uses: webfactory/ssh-agent@v0.9.0
         with:
           ssh-private-key: ${{ secrets.FLAKE_SSH_KEY }}
 
-      - run: nix flake update
+      - run: $(nix-build --no-out-link -A pkgs.unstable.tack)/bin/tack update
+        env:
+          GH_TOKEN: ${{ github.token }}
 
       # eval-only gate: catches insecure/broken/removed packages without building
       - run: |
           for host in scopecreep thinkpad desknix; do
-            nix eval ".#nixosConfigurations.$host.config.system.build.toplevel.drvPath"
+            nix-instantiate -A "hosts.$host.config.system.build.toplevel"
           done
 
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git diff --quiet flake.lock || {
-            git add flake.lock
-            git commit -m "chore(flake.lock): update"
+          git diff --quiet .tack || {
+            git add .tack
+            git commit -m "chore(pins): update"
             git push
           }

@@ -2,6 +2,9 @@
 {
   repoRoot = "/home/max/nixconfig";
 
+  # Where the VPS keeps its own clone, for the nightly upgrade and the prebuild.
+  vpsCheckout = "/var/lib/nixconfig";
+
   # The huurhunter monitor container's egress Floating IPs, kept in the private
   # huurhunter repo. Empty means plain NAT out of the VPS's main IP.
   huurhunter.egressFips = my.sources.huurhunter.egressFips or [ ];

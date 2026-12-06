@@ -23,7 +23,7 @@ imports.
 
 The outer attrset is imported with no arguments, so the namespace tree is known
 before anything is evaluated; `my`, `pkgs`, `lib`, `config` arrive at the leaf
-through specialArgs. A shard therefore cannot read flake inputs or build a
+through specialArgs. A shard therefore cannot read pins or build a
 derivation, and must not try: wiring lives in the root files only (`default.nix`
 knot, `modules.nix`, `packages.nix`, `hosts.nix`, `meta.nix`, `lib.nix`).
 
@@ -63,14 +63,14 @@ Rules of thumb:
 - Repo packages: `my.pkgs.<name>` (`packages/definitions/`), wrapped programs
   `my.pkgs.wrapped.<name>`, the second nixpkgs `my.pkgs.unstable.<name>`. No
   `pkgs.self`, `pkgs.custom`, `pkgs.unstable`, no overlays on hosts.
-- Packages from other flakes: `my.pkgs.<name>` via `fromInputs` in `packages.nix`.
+- Packages from pins: `my.pkgs.<name>` via `fromInputs` in `packages.nix`.
 - Third-party NixOS modules: `imports = [ my.modules.external.<name> ]`, wired
   once in `modules.nix` (walker, stalker, disko, agenix, breadhero, ...).
 - Plain data (repo root path, theme, the huurhunter FIP list): `my.meta.*`.
 - Something the VPS should pre-build for the other machines:
   `my.cachePackages.<name> = my.pkgs.<name>;` in the leaf that uses it. ROUTE 4 in
   `packages.nix` folds every host's `my.cachePackages` into `my.pkgs.cache`, which
-  harmonia's nightly names as `github:maxverbeek/nixconfig#cache`.
+  harmonia's nightly builds as `pkgs.cache`.
 - Impure, live-editable config (niri's kdl, the wallpapers, the agents' shared
   files) is read from the working tree at `my.meta.repoRoot`; moving such a
   directory dangles symlinks on the running system until the next rebuild.
@@ -83,10 +83,10 @@ Rules of thumb:
 - **New wrapped program**: `wrappers/configured/<name>.nix` declaring
   `wrappers.configured.<name>` (import an upstream `wlib.wrapperModules.<name>`
   or a local definition from `wrappers/modules/<name>.nix`); it appears as
-  `my.pkgs.wrapped.<name>` and `nix build .#wrapped.<name>`.
+  `my.pkgs.wrapped.<name>` and `nix-build -A pkgs.wrapped.<name>`.
 - **New host**: `hosts/<name>/default.nix` declaring `nixos.hosts.<name>`, with
   the generated hardware config next to it as `hardware.nix` declaring the same
-  leaf; it appears as `nixosConfigurations.<name>`.
+  leaf; it appears as `hosts.<name>`.
 - **Restructuring** (moving a leaf between files or collections) must not change
   what a host gets: evaluate each host with `nix.registry = lib.mkForce { }` and
   compare `toplevel.drvPath`; if a hash moves, the derivation graphs may differ

@@ -3,7 +3,7 @@
     { lib, ... }:
     {
       # Leaves write `my.cachePackages.<name>` next to where they use the package;
-      # packages.nix unions them across hosts into `nix build .#cache`.
+      # packages.nix unions them across hosts into `nix-build -A pkgs.cache`.
       options.my.cachePackages = lib.mkOption {
         type = lib.types.lazyAttrsOf lib.types.package;
         default = { };

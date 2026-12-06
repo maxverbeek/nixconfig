@@ -1,36 +1,36 @@
+host := `hostname`
+
 switch *ARGS:
     git pull --rebase --autostash
-    nixos-rebuild switch --sudo --flake . {{ARGS}}
+    nixos-rebuild switch --sudo --file . --attr hosts.{{host}} {{ARGS}}
 
 apply host:
-  #!/usr/bin/env bash
-  set -euo pipefail
-  store_path=$(nix flake prefetch --json . | jq -r '.storePath')
-  nix copy --to ssh://root@{{host}} --no-check-sigs "$store_path"
-  ssh root@{{host}} "nixos-rebuild switch --flake ${store_path}#{{host}}"
+    nixos-rebuild switch --file . --attr hosts.{{host}} --build-host root@{{host}} --target-host root@{{host}}
 
 test:
-    nixos-rebuild test --sudo --flake .
+    nixos-rebuild test --sudo --file . --attr hosts.{{host}}
 
 deploy host ip:
-    nix run github:nix-community/nixos-anywhere -- --flake .#{{host}} --target-host root@{{ip}}
+    nixos-anywhere --target-host root@{{ip}} --store-paths \
+        "$(nix-build --no-out-link -A hosts.{{host}}.config.system.build.diskoScript)" \
+        "$(nix-build --no-out-link -A hosts.{{host}}.config.system.build.toplevel)"
 
 update:
     just lockfile && just commit && just
 
-# CI owns the server/shared inputs; update laptop-only inputs here,
+# CI owns the server/shared pins; update laptop-only pins here,
 # e.g. `just lockfile barbell`. No args = full update (rarely needed).
 lockfile *INPUTS:
     git pull --rebase --autostash
-    nix flake update {{INPUTS}}
+    GH_TOKEN=$(gh auth token) tack update {{INPUTS}}
 
 
-changes := `git diff-index HEAD flake.lock`
+changes := `git diff-index HEAD .tack`
 
 commit:
     if [ -n "{{changes}}" ]; then
-    git add flake.lock
-    git commit -m "chore(flake.lock): update"
+    git add .tack
+    git commit -m "chore(pins): update"
     else
     exit 1
     fi
