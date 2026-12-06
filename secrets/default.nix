@@ -5,7 +5,6 @@
   breadhero-slack-bot-token.file = ./breadhero-slack-bot-token.age;
   breadhero-slack-signing-secret.file = ./breadhero-slack-signing-secret.age;
   breadhero-leaderboard-api-key.file = ./breadhero-leaderboard-api-key.age;
-  feedbackers-env.file = ./feedbackers-env.age;
   huurhunter-env.file = ./huurhunter-env.age;
   huurhunter-monitor-env.file = ./huurhunter-monitor-env.age;
   webdav-htpasswd.file = ./webdav-htpasswd.age;

@@ -11,7 +11,6 @@
     "disko": "github:nix-community/disko",
     "elephant": "github:abenz1267/elephant",
     "elephant-gitlab": "github:maxverbeek/elephant-gitlab",
-    "feedbackers": "git+ssh://git@github.com/maxverbeek/feedbackers",
     "gitlab-reviewer": "github:maxverbeek/gitlab-reviewer",
     "huurhunter": "git+ssh://git@github.com/maxverbeek/huurhunter",
     "mictap": "git+ssh://git@github.com/maxverbeek/mictap",
@@ -122,14 +121,6 @@
     "narHash": "sha256-pu19RhSzxKXfjlSddOK1lkxBHr3N5CiJwGoP150GNRE=",
     "lastModified": 1795942535,
     "public": true
-  },
-  "feedbackers": {
-    "type": "git",
-    "url": "ssh://git@github.com/maxverbeek/feedbackers",
-    "ref": "HEAD",
-    "rev": "6e0e37b2f1725d2c124a1a639079c3b847b73a34",
-    "narHash": "sha256-z4U/EKRnpVMBre+FyFgOOGSYA98JrrvgtH/EaoEfI0w=",
-    "lastModified": 1795942795
   },
   "gitlab-reviewer": {
     "type": "github",

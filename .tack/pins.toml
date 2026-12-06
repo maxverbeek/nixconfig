@@ -82,9 +82,6 @@ url = "git+ssh://git@github.com/maxverbeek/conflucloner"
 [inputs.max.copd]
 url = "github:maxverbeek/copd"
 
-[inputs.max.feedbackers]
-url = "git+ssh://git@github.com/maxverbeek/feedbackers"
-
 [inputs.max.gitlab-reviewer]
 url = "github:maxverbeek/gitlab-reviewer"
 

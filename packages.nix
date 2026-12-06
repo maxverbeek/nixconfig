@@ -50,7 +50,6 @@ let
     breadhero = my.sources.breadhero.packages.${system}.default;
     copd = my.sources.copd.packages.${system}.default;
     copd-deps = my.sources.copd.packages.${system}.deps;
-    feedbackers = my.sources.feedbackers.packages.${system}.default;
     huurhunter = my.sources.huurhunter.packages.${system}.default;
 
     # The input's overlay builds against our nixpkgs. Its own `packages` output
@@ -79,6 +78,7 @@ let
       my.sources.agenix.packages.${system}.default
       my.sources.disko.packages.${system}.default
       pkgs.nixos-anywhere
+      unstable.tack
     ];
   };
 in

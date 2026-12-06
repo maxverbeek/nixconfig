@@ -13,7 +13,6 @@
         network.hetzner-cloudinit
         services.n8n
         services.webdav
-        services.feedbackers
         services.breadhero
         services.huurhunter
         services.copd

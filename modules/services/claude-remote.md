@@ -10,7 +10,7 @@ wait on interactive prompts, and report what you did in the session.
   `xdg-open`, niri, foot don't exist here).
 - Small: 4 cores, ~7.6 GB RAM, nix `max-jobs = 1`. Run heavy builds with
   `nice` and don't start several at once.
-- It hosts live services (n8n, webdav, feedbackers, breadhero, huurhunter,
+- It hosts live services (n8n, webdav, breadhero, huurhunter,
   copd, harmonia, mictap, maxtransfer). Don't stop or restart them unless
   asked. Inspect with `systemctl status` / `journalctl -u <unit>`.
 - `sudo` is passwordless. Use it only for what the task needs.
@@ -64,7 +64,7 @@ Never touch existing records unless asked.
   rebuild into that directory, no switch.
 - App with a backend: follow the existing services, e.g.
   `modules/services/n8n.nix` (systemd service + `reverse_proxy`) or
-  `modules/services/breadhero.nix` (packaged flake input in a guest with
+  `modules/services/breadhero.nix` (packaged pin in a guest with
   `proxy."<host>" = port`). Ports must not clash with other services.
 - Check with `curl -I https://<name>.maxverbeek.dev` before reporting done.
 
