@@ -19,6 +19,7 @@
       boot.supportedFilesystems = [ "ntfs" ];
 
       networking.hostId = "aa111111";
+      boot.zfs.forceImportRoot = false;
       networking.extraHosts = ''
         127.0.0.1 keycloak
       '';

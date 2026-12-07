@@ -5,6 +5,8 @@
 
 [all_follow]
 
+# maxverbeek/* projects go in this group, unless another group's follows
+# constrain them (elephant-gitlab sits in launcher for the Go toolchain).
 [groups.max]
 follows = { nixpkgs = "unstable" }
 
@@ -19,7 +21,7 @@ follows = { elephant = "elephant", nixpkgs = "nixpkgs" }
 # nixpkgs
 
 [inputs.nixpkgs]
-url = "github:nixos/nixpkgs/nixos-26.05"
+url = "github:nixos/nixpkgs/nixos-26.11"
 
 [inputs.unstable]
 url = "github:nixos/nixpkgs/nixos-unstable"
@@ -44,17 +46,13 @@ follows = { nixpkgs = "nixpkgs" }
 url = "github:claymorwan/catppuccin"
 type = "fetch"
 
-[inputs.claude-picker]
-url = "github:maxverbeek/claude-picker"
-type = "fetch"
-
 # no nixpkgs follow: keeps its cachix binary cache usable
 [inputs.claude-code]
 url = "github:sadjow/claude-code-nix"
 
-# no nixpkgs follow: upstream needs ffmpeg_9, absent in nixos-26.05
 [inputs.zen-browser]
 url = "github:0xc000022070/zen-browser-flake"
+follows = { nixpkgs = "nixpkgs" }
 
 # launcher
 
@@ -76,6 +74,10 @@ url = "git+ssh://git@github.com/maxverbeek/barbell"
 
 [inputs.max.breadhero]
 url = "git+ssh://git@github.com/maxverbeek/breadhero"
+
+[inputs.max.claude-picker]
+url = "github:maxverbeek/claude-picker"
+type = "fetch"
 
 [inputs.max.clankertyper]
 url = "git+ssh://git@github.com/maxverbeek/clankertyper"

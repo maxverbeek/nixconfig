@@ -102,9 +102,6 @@
         kdePackages.kolourpaint
         librsvg
         (lib.lowPrio minikube)
-        # stable's build hits a wrap-gapps-hook bug; drop the unstable pin
-        # once nixos-26.05 builds it again
-        my.pkgs.unstable.mongodb-compass
         mr
         nautilus
         fastfetch

@@ -2,13 +2,13 @@ host := `hostname`
 
 switch *ARGS:
     git pull --rebase --autostash
-    nixos-rebuild switch --sudo --file . --attr hosts.{{host}} {{ARGS}}
+    nh os switch --file . hosts.{{host}} {{ARGS}}
 
 apply host:
-    nixos-rebuild switch --file . --attr hosts.{{host}} --build-host root@{{host}} --target-host root@{{host}}
+    nh os switch --file . hosts.{{host}} --build-host root@{{host}} --target-host root@{{host}}
 
 test:
-    nixos-rebuild test --sudo --file . --attr hosts.{{host}}
+    nh os test --file . hosts.{{host}}
 
 deploy host ip:
     nixos-anywhere --target-host root@{{ip}} --store-paths \

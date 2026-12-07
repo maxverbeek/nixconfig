@@ -15,7 +15,7 @@
     "gitlab-reviewer": "github:maxverbeek/gitlab-reviewer",
     "huurhunter": "git+ssh://git@github.com/maxverbeek/huurhunter",
     "mictap": "git+ssh://git@github.com/maxverbeek/mictap",
-    "nixpkgs": "github:nixos/nixpkgs/nixos-26.05",
+    "nixpkgs": "github:nixos/nixpkgs/nixos-26.11",
     "stalker": "git+ssh://git@github.com/maxverbeek/stalker",
     "unstable": "github:nixos/nixpkgs/nixos-unstable",
     "verklaarbaas": "git+ssh://git@github.com/maxverbeek/verklaarbaas",
@@ -165,9 +165,9 @@
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "9aa1957a97793db1ac0df0b9f6a9d1da286a24f9",
-    "narHash": "sha256-n1a5xx+EsopmJXtW7iCKm/ZdWxndx4FJT8ZFpGbvkXo=",
-    "lastModified": 1795963614,
+    "rev": "dd3cfcafd3168dacca0c76edcb40f60247041ade",
+    "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
+    "lastModified": 1796288735,
     "public": true
   },
   "stalker": {
@@ -226,9 +226,9 @@
     "type": "github",
     "owner": "0xc000022070",
     "repo": "zen-browser-flake",
-    "rev": "54a98d626fb68287179643074839db22c169bae7",
-    "narHash": "sha256-FUOzBXkIazfCeEVoaq8HwlJu7R3ZF3KSH/97sRR5WXw=",
-    "lastModified": 1795991466,
+    "rev": "de14ed464de4f887db6b6679db3d3efa295deb41",
+    "narHash": "sha256-HJQuYdmG6HpYdDmbUQjkPBdJLsnGzzohZmCywgIcszI=",
+    "lastModified": 1796591211,
     "public": true
   }
 }

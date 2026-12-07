@@ -25,7 +25,6 @@
       boot.loader.efi.canTouchEfiVariables = true;
       boot.initrd.luks.devices.root = {
         device = "/dev/disk/by-uuid/6e465077-1649-4e33-a5bf-55274047905c";
-        preLVM = true;
         allowDiscards = true;
       };
       boot.kernelPackages = pkgs.linuxPackages_latest;
