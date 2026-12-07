@@ -149,9 +149,9 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/huurhunter",
     "ref": "HEAD",
-    "rev": "4bd640df2acbc9cfa1bfa297407e46e07374ccd7",
-    "narHash": "sha256-MOsqPTQWlSlpARMG/rKgrm+khgpQGtfDNqtpv1ZTpVw=",
-    "lastModified": 1795334799
+    "rev": "c2d0c14ba049d7552aeebe42f1665a5a87b610de",
+    "narHash": "sha256-kemNdJS9vYSW5HuKcyz8b92a8m2p+Y+rcuYfuarHQDA=",
+    "lastModified": 1796670828
   },
   "mictap": {
     "type": "git",
