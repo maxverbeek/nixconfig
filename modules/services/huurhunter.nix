@@ -31,6 +31,17 @@
       # The FIP list lives in the PRIVATE huurhunter repo (`egressFips` flake
       # output), not here: nixconfig is public. Empty list -> plain NAT on the
       # main IP until a FIP is provisioned.
+      # Who gets notified about what. Both guests need it: web sends by it, the
+      # monitor skips media for listings no route could want.
+      routes = [
+        {
+          channel = "$TELEGRAM_CHAT_ID"; # expanded from the web env secret
+          maxPrice = 1300;
+          minSurface = 36;
+          maxBikeMinutes.Carbon = 5;
+        }
+      ];
+
       fips = my.meta.huurhunter.egressFips;
       egressFip = if fips == [ ] then null else builtins.head fips;
     in
@@ -59,7 +70,10 @@
             { secrets, ... }:
             {
               inherit users;
-              services.huurhunter.stateDir = dbDir;
+              services.huurhunter = {
+                stateDir = dbDir;
+                inherit routes;
+              };
               services.huurhunter-web = {
                 enable = true;
                 address = "0.0.0.0:${toString webPort}";
@@ -89,7 +103,10 @@
             { secrets, ... }:
             {
               inherit users;
-              services.huurhunter.stateDir = dbDir;
+              services.huurhunter = {
+                stateDir = dbDir;
+                inherit routes;
+              };
               services.huurhunter-monitor = {
                 enable = true;
                 browser = true;
