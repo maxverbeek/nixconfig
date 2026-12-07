@@ -50,33 +50,33 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/barbell",
     "ref": "HEAD",
-    "rev": "e2c6d8caacda08dfa1f18de46624135e858def04",
-    "narHash": "sha256-nwLn+d0XZZQ5k1XPpXIqBIN32F1FZo7WdZ90QCYpMJY=",
-    "lastModified": 1796213346
+    "rev": "5364f199ef6e0ccfb2431e200a9767025cb26037",
+    "narHash": "sha256-Ru1GGsncXG+gZvZ4b0TsU2nPzANbMuwy3msjHzXCkFU=",
+    "lastModified": 1796547545
   },
   "breadhero": {
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/breadhero",
     "ref": "HEAD",
-    "rev": "c9b9ea583c10f3b6c57724d5a9669491e7797d4f",
-    "narHash": "sha256-CBhbxkdkFSde0F3MWoHOevdt9veMINKiKxlx0Vew4s4=",
-    "lastModified": 1795942668
+    "rev": "855414de6c7ff40e28b467b289d821f883e157ca",
+    "narHash": "sha256-ofoEmMQ0b98xBec+TpzfkzpEM32wSeJfW0IHPEPFt9w=",
+    "lastModified": 1796547934
   },
   "clankertyper": {
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/clankertyper",
     "ref": "HEAD",
-    "rev": "ff1a87c2a393b7231c4a61e157c48d05f425b211",
-    "narHash": "sha256-pvCSuI+BE34aUNACyBmsNGfut9fASkbqq8pHqo7yTnk=",
-    "lastModified": 1795942597
+    "rev": "5cc565ba8af2bb2ef48de61768819549758808dd",
+    "narHash": "sha256-LR47mw7K6ddoYI2ssvWdkmGGoX284iK/rxgQXb7aYfQ=",
+    "lastModified": 1796547717
   },
   "claude-code": {
     "type": "github",
     "owner": "sadjow",
     "repo": "claude-code-nix",
-    "rev": "19faa670a1e75f6fb055ae401b5d3d792371e077",
-    "narHash": "sha256-wOpnOftqLD2aIG0bv39tbKwayZfW7iQ2gWsykIOToGg=",
-    "lastModified": 1795572098,
+    "rev": "1d5632bc351b8adf13b8f04ca828da77ca5a9011",
+    "narHash": "sha256-FY2vTkyG1L+PPAJKcDoBJHtKRPUSk6D642BSVqLA2X0=",
+    "lastModified": 1796414499,
     "public": true
   },
   "claude-picker": {
@@ -104,9 +104,9 @@
     "type": "github",
     "owner": "maxverbeek",
     "repo": "copd",
-    "rev": "ee98e7c7c4f37312dd8829cc28e947fe3a31cf2e",
-    "narHash": "sha256-sIFhdQ9BUcbE84Gs502qlfqPHQv+hDk4CiPbHq5MXNE=",
-    "lastModified": 1795942324,
+    "rev": "0ca4232f187949b11ff8f95d51b0f35865a923e4",
+    "narHash": "sha256-Q8AUIjVkwq3gQklZEN1gfxUbnbL1nKA4SCnJC53gh9Q=",
+    "lastModified": 1796547480,
     "public": true
   },
   "disko": {
@@ -131,18 +131,18 @@
     "type": "github",
     "owner": "maxverbeek",
     "repo": "elephant-gitlab",
-    "rev": "64ddffbcd7c28b45c42f12555bc18a9dc91cde4b",
-    "narHash": "sha256-pu19RhSzxKXfjlSddOK1lkxBHr3N5CiJwGoP150GNRE=",
-    "lastModified": 1795942535,
+    "rev": "e565f182e5f50f4f17a2e12e7f6fc1f082be6581",
+    "narHash": "sha256-Lo72AghVP4PbuJAj0n16Xh2VlTFsuE7Ty0QrldJ5P6s=",
+    "lastModified": 1796547652,
     "public": true
   },
   "gitlab-reviewer": {
     "type": "github",
     "owner": "maxverbeek",
     "repo": "gitlab-reviewer",
-    "rev": "11d92bc30202d1028bbb1c4e6ae2ce543ba96c5c",
-    "narHash": "sha256-CF4j2yCxyVlG/G3al1cpzR+BX36SPOb7bTQUTn/wIgQ=",
-    "lastModified": 1795942344,
+    "rev": "435514a01d1f7e1989151549b8e3a10766d2c0ae",
+    "narHash": "sha256-VVKcOmpy8+TZXDbkHW8/jEx5xy36suUMfrJ3eea1OPM=",
+    "lastModified": 1796547508,
     "public": true
   },
   "huurhunter": {
@@ -157,9 +157,9 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/mictap",
     "ref": "HEAD",
-    "rev": "251bef659c84781b7b697dd75eb7b5f2cadd0041",
-    "narHash": "sha256-m+MBFO0RTC3t38MShS5fR4LIn3CQ6QYLulce2uwHRag=",
-    "lastModified": 1795942534
+    "rev": "c0bb3d4be07b335e5e37ad8ae5c51e23475dfce5",
+    "narHash": "sha256-MnrmS9Wr1oypxhIOaGGpGKWk4OTKhllhufBSRhOVUw0=",
+    "lastModified": 1796547594
   },
   "nixpkgs": {
     "type": "github",
@@ -174,17 +174,17 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/stalker",
     "ref": "HEAD",
-    "rev": "17a9d5be6d1c9885a4410ef3373100fc1f1e5c28",
-    "narHash": "sha256-edSpmamCFtyhH7ecaUSFFemLq9BxTBj8Ut+27IoLCd0=",
-    "lastModified": 1796129440
+    "rev": "e9846ab619f2ba48b9d1a5c32a22382906ad49eb",
+    "narHash": "sha256-aawsKJzQynVmjAVB4fhDzV6guyRV8/xVbs2SxgAU6ZE=",
+    "lastModified": 1796548195
   },
   "unstable": {
     "type": "github",
     "owner": "nixos",
     "repo": "nixpkgs",
-    "rev": "e713fda5ec9fad59317d86214b1ee646a11896ea",
-    "narHash": "sha256-OKvZpNQnLc24N/vuklyiHDYmFT4ZQRb5b3Rovh1/Hkg=",
-    "lastModified": 1795911899,
+    "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
+    "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
+    "lastModified": 1796087880,
     "public": true
   },
   "verklaarbaas": {
@@ -208,18 +208,18 @@
     "type": "github",
     "owner": "nix-community",
     "repo": "nix-wrapper-modules",
-    "rev": "58ec472d2543308372934a74323efc0b5546922b",
-    "narHash": "sha256-99m27qaukQ/o9YZfuINO74MfK3lFk3+HesgvYATZeZI=",
-    "lastModified": 1795944429,
+    "rev": "acb68df0aab906f1200454e76e7ee0d2447d071a",
+    "narHash": "sha256-rRhyS2CChFzN92stuexJ88aUs2oYT/7KVMqiwCQHZqM=",
+    "lastModified": 1796515603,
     "public": true
   },
   "xtee": {
     "type": "github",
     "owner": "maxverbeek",
     "repo": "xtee",
-    "rev": "edaacebf0683543cbef46be995dc9e44337dc6a4",
-    "narHash": "sha256-dqI9lFPn2tW7pxJDVbjR29E56YmDIcI3qKPm8k2/ncY=",
-    "lastModified": 1795942328,
+    "rev": "abe63b367e0ca1844227ecd746a742108606b9ea",
+    "narHash": "sha256-o2yEXyMqaPk/sv0yHfq5btSLPmOb+mvjD76TFFtrvsE=",
+    "lastModified": 1796547475,
     "public": true
   },
   "zen-browser": {
