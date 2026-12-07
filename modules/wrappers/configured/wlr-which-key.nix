@@ -50,6 +50,11 @@
             cmd = "theme-toggle";
           }
           {
+            key = "g";
+            desc = "A(g)ent sessions (resume claude)";
+            cmd = "walker -m menus:claudesessions";
+          }
+          {
             key = "c";
             desc = "Open config files";
             submenu = [

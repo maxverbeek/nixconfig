@@ -44,6 +44,10 @@ follows = { nixpkgs = "nixpkgs" }
 url = "github:claymorwan/catppuccin"
 type = "fetch"
 
+[inputs.claude-picker]
+url = "github:maxverbeek/claude-picker"
+type = "fetch"
+
 # no nixpkgs follow: keeps its cachix binary cache usable
 [inputs.claude-code]
 url = "github:sadjow/claude-code-nix"

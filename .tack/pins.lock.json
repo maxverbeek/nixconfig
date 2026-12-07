@@ -6,6 +6,7 @@
     "breadhero": "git+ssh://git@github.com/maxverbeek/breadhero",
     "clankertyper": "git+ssh://git@github.com/maxverbeek/clankertyper",
     "claude-code": "github:sadjow/claude-code-nix",
+    "claude-picker": "github:maxverbeek/claude-picker",
     "conflucloner": "git+ssh://git@github.com/maxverbeek/conflucloner",
     "copd": "github:maxverbeek/copd",
     "disko": "github:nix-community/disko",
@@ -76,6 +77,19 @@
     "rev": "19faa670a1e75f6fb055ae401b5d3d792371e077",
     "narHash": "sha256-wOpnOftqLD2aIG0bv39tbKwayZfW7iQ2gWsykIOToGg=",
     "lastModified": 1795572098,
+    "public": true
+  },
+  "claude-picker": {
+    "type": "github",
+    "owner": "maxverbeek",
+    "repo": "claude-picker",
+    "rev": "74f14df0cd1f346e9cdcf9dbf5ee5744ec068ee9",
+    "narHash": "sha256-eLU6Rp3k/7BH/Ay0WVj9tJx7nYiKXuRxsZIkZRyLqqQ=",
+    "lastModified": 1796634006,
+    "archive": {
+      "hash": "sha256-b0kgBw0Sg6Uq4AxDTZuh+nDXR5ieVbrl+eoJo3weCvQ=",
+      "outHash": "sha256-uJ6C1N7npCXMf3wvP2ilmPWaSBv9glDLcwumK6AsNbc="
+    },
     "public": true
   },
   "conflucloner": {

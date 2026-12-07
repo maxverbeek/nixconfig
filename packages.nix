@@ -56,6 +56,9 @@ let
     # is what its cachix cache serves, but that is a different derivation.
     claude-code = (my.sources.claude-code.overlays.default pkgs pkgs).claude-code;
 
+    # a source tree with a callPackage function, not a flake
+    claude-picker = pkgs.callPackage my.sources.claude-picker { };
+
     # a source tree, not a package: gtk.nix reads css files out of it
     adw-catppuccin = my.sources.adw-catppuccin;
   };

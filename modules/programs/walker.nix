@@ -65,6 +65,11 @@
       environment.etc."xdg/elephant/providers/gitlab.so".source =
         "${elephantpkg}/lib/elephant/providers/gitlab.so";
 
+      # The menus provider scans <xdg config dir>/elephant/menus the same way.
+      environment.etc."xdg/elephant/menus/claude_picker.lua".source =
+        "${my.pkgs.claude-picker}/share/elephant/menus/claude_picker.lua";
+      environment.systemPackages = [ my.pkgs.claude-picker ];
+
       programs.walker = {
         enable = true;
 
@@ -165,9 +170,11 @@
         unitConfig.ConditionEnvironment = "WAYLAND_DISPLAY";
         # Launched apps and runner commands resolve through this PATH.
         path = [ "/run/current-system/sw" ];
-        restartTriggers = map (p: config.environment.etc."xdg/elephant/providers/${p}.so".source) (
-          defaultProviders ++ [ "gitlab" ]
-        );
+        restartTriggers =
+          map (p: config.environment.etc."xdg/elephant/providers/${p}.so".source) (
+            defaultProviders ++ [ "gitlab" ]
+          )
+          ++ [ config.environment.etc."xdg/elephant/menus/claude_picker.lua".source ];
         serviceConfig = {
           Type = "simple";
           ExecStart = "${config.services.elephant.package}/bin/elephant";
