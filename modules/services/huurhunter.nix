@@ -33,13 +33,21 @@
       # main IP until a FIP is provisioned.
       # Who gets notified about what. Both guests need it: web sends by it, the
       # monitor skips media for listings no route could want.
+      # Channels are variables from the web env secret.
       routes = [
         {
-          channel = "$TELEGRAM_CHAT_ID"; # expanded from the web env secret
+          channel = "$TELEGRAM_CHAT_ID_MOVE";
           maxPrice = 1300;
           minSurface = 36;
           maxBikeMinutes.Carbon = 5;
         }
+        # The original group, kept for reference:
+        # {
+        #   channel = "$TELEGRAM_CHAT_ID";
+        #   maxPrice = 1300;
+        #   minSurface = 36;
+        #   maxBikeMinutes.Carbon = 5;
+        # }
       ];
 
       fips = my.meta.huurhunter.egressFips;
