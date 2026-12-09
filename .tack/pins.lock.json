@@ -157,9 +157,9 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/mictap",
     "ref": "HEAD",
-    "rev": "c0bb3d4be07b335e5e37ad8ae5c51e23475dfce5",
-    "narHash": "sha256-MnrmS9Wr1oypxhIOaGGpGKWk4OTKhllhufBSRhOVUw0=",
-    "lastModified": 1796547594
+    "rev": "a69b4f74f2870a7567d3fa43d0ebf951c299ded2",
+    "narHash": "sha256-VsKRefnM2Gyygqhy+9HVKoC+GWnfb/WNBm/OzkpU8tk=",
+    "lastModified": 1796847688
   },
   "nixpkgs": {
     "type": "github",

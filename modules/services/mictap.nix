@@ -1,8 +1,10 @@
 {
   nixos.services.mictap =
-    { my, ... }:
+    { config, my, ... }:
     {
       imports = [ my.modules.external.mictap-server ];
+
+      my.cachePackages.crispasr = config.services.mictap.server.crispasr;
 
       services.mictap.server = {
         enable = true;
