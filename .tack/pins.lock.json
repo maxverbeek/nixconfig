@@ -16,6 +16,7 @@
     "huurhunter": "git+ssh://git@github.com/maxverbeek/huurhunter",
     "mictap": "git+ssh://git@github.com/maxverbeek/mictap",
     "nixpkgs": "github:nixos/nixpkgs/nixos-26.11",
+    "reviewr": "git+ssh://git@github.com/maxverbeek/reviewr",
     "stalker": "git+ssh://git@github.com/maxverbeek/stalker",
     "unstable": "github:nixos/nixpkgs/nixos-unstable",
     "verklaarbaas": "git+ssh://git@github.com/maxverbeek/verklaarbaas",
@@ -169,6 +170,14 @@
     "narHash": "sha256-T8KUB70oTLD9fjeCP0yS2gNVD4FiVTParnFUtZy42oI=",
     "lastModified": 1796288735,
     "public": true
+  },
+  "reviewr": {
+    "type": "git",
+    "url": "ssh://git@github.com/maxverbeek/reviewr",
+    "ref": "HEAD",
+    "rev": "190dd1c0eee637b38c040fe7e7a051658b6cc7bd",
+    "narHash": "sha256-kx6dwRrjhaWLvH1Y5Ahb97/pZIsZXCLdZteqmAl4IkU=",
+    "lastModified": 1796723152
   },
   "stalker": {
     "type": "git",

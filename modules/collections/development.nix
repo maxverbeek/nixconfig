@@ -12,6 +12,7 @@
         programs.vscode
         programs.gog
         programs.conflucloner
+        programs.reviewr
         programs.dev-tools
         programs.gitlab
         programs.claude

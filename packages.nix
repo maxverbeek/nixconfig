@@ -59,6 +59,8 @@ let
     # a source tree with a callPackage function, not a flake
     claude-picker = pkgs.callPackage my.sources.claude-picker { };
 
+    reviewr = import my.sources.reviewr { pkgs = unstable; };
+
     # a source tree, not a package: gtk.nix reads css files out of it
     adw-catppuccin = my.sources.adw-catppuccin;
   };
