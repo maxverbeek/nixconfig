@@ -183,9 +183,9 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/stalker",
     "ref": "HEAD",
-    "rev": "bbfc9ba541cecaceb3f787674e1c751118eb9375",
-    "narHash": "sha256-dHWRhbptXbudqlXnJ7fW065ujHDAU4swMonGvlfBJ2A=",
-    "lastModified": 1797267039
+    "rev": "b6e8bcd9ff603bdc63686c1dc12aaf19019ae3c2",
+    "narHash": "sha256-PnbAM+B1S8zDPbINSm4ZsLf5gJSP0YyhRlnXtgzowy0=",
+    "lastModified": 1797267502
   },
   "unstable": {
     "type": "github",
