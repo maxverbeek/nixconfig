@@ -55,7 +55,7 @@
         after = [ "network.target" ];
         wantedBy = [ "multi-user.target" ];
         serviceConfig = {
-          ExecStart = "${pkgs.rclone}/bin/rclone serve webdav --addr :${toString port} --htpasswd ${htpasswdFile} ${serveDirectory}";
+          ExecStart = "${pkgs.rclone}/bin/rclone serve webdav --dir-cache-time 1s --addr :${toString port} --htpasswd ${htpasswdFile} ${serveDirectory}";
           Restart = "always";
           User = "webdav";
           Group = "webdav";
