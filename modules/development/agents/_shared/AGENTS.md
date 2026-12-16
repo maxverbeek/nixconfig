@@ -42,6 +42,9 @@ from other GitLab groups (e.g. `legal-mike/<repo>`) live at
 - No backwards-compat shims, no defensive validation past system
   boundaries, no half-finished implementations.
 - Never leave a task partially done and report it as complete.
+- For open questions, pick a default and list what you picked. Only ask
+  when the answer changes the design or is hard to undo.
+- Regenerate or delete stale outputs before pointing at a folder of results.
 
 ## Waiting on things (listeners, polls, background builds)
 

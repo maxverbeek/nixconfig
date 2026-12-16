@@ -61,6 +61,8 @@ let
 
     reviewr = import my.sources.reviewr { pkgs = unstable; };
 
+    stencil = pkgs.callPackage my.sources.stencil { };
+
     # a source tree, not a package: gtk.nix reads css files out of it
     adw-catppuccin = my.sources.adw-catppuccin;
   };

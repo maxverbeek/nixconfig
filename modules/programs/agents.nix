@@ -85,6 +85,8 @@
 
         "L+ %h/.agents/skills/herdr - - - - ${my.pkgs.wrapped.herdr}/share/skills/herdr/herdr"
         "L+ %h/.claude/skills/herdr - - - - ${my.pkgs.wrapped.herdr}/share/skills/herdr/herdr"
+
+        "L+ %h/.claude/skills/stencil - - - - ${my.pkgs.stencil}/share/skills/stencil"
       ];
 
       environment.systemPackages = [
@@ -96,6 +98,7 @@
         pkgs.libnotify
         my.pkgs.claude-sessions
         my.pkgs.wrapped.herdr
+        my.pkgs.stencil
       ];
 
       # tmpfiles cannot express "normalise an existing file", hence a oneshot.
