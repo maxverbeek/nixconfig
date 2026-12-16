@@ -18,6 +18,7 @@
     "nixpkgs": "github:nixos/nixpkgs/nixos-26.11",
     "reviewr": "git+ssh://git@github.com/maxverbeek/reviewr",
     "stalker": "git+ssh://git@github.com/maxverbeek/stalker",
+    "stencil": "git+ssh://git@github.com/maxverbeek/stencil",
     "unstable": "github:nixos/nixpkgs/nixos-unstable",
     "verklaarbaas": "git+ssh://git@github.com/maxverbeek/verklaarbaas",
     "walker": "github:abenz1267/walker",
@@ -183,9 +184,17 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/stalker",
     "ref": "HEAD",
-    "rev": "b6e8bcd9ff603bdc63686c1dc12aaf19019ae3c2",
-    "narHash": "sha256-PnbAM+B1S8zDPbINSm4ZsLf5gJSP0YyhRlnXtgzowy0=",
-    "lastModified": 1797267502
+    "rev": "a4e6b319e8af2729ad3790dd1d33eb240ff9db36",
+    "narHash": "sha256-IIFanPqmjDYWSQRHDlPeaXHXtEbPuMiRhnrULdIS0eU=",
+    "lastModified": 1797439296
+  },
+  "stencil": {
+    "type": "git",
+    "url": "ssh://git@github.com/maxverbeek/stencil",
+    "ref": "HEAD",
+    "rev": "703842d302761be9ec780d8b17f91975205abe4a",
+    "narHash": "sha256-/pVBuZCLu9umG3pKuTiRmG62295z74pItFs9clDi0gk=",
+    "lastModified": 1797437962
   },
   "unstable": {
     "type": "github",

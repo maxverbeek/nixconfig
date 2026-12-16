@@ -104,6 +104,10 @@ type = "fetch"
 [inputs.max.stalker]
 url = "git+ssh://git@github.com/maxverbeek/stalker"
 
+[inputs.max.stencil]
+url = "git+ssh://git@github.com/maxverbeek/stencil"
+type = "fetch"
+
 [inputs.max.verklaarbaas]
 url = "git+ssh://git@github.com/maxverbeek/verklaarbaas"
 
