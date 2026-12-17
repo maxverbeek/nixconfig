@@ -86,7 +86,9 @@
         "L+ %h/.agents/skills/herdr - - - - ${my.pkgs.wrapped.herdr}/share/skills/herdr/herdr"
         "L+ %h/.claude/skills/herdr - - - - ${my.pkgs.wrapped.herdr}/share/skills/herdr/herdr"
 
-        "L+ %h/.claude/skills/stencil - - - - ${my.pkgs.stencil}/share/skills/stencil"
+        # stencil reaches Claude as a plugin (claude.nix); drop the old
+        # standalone skill link so the skill is not listed twice.
+        "r %h/.claude/skills/stencil"
       ];
 
       environment.systemPackages = [

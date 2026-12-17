@@ -14,10 +14,14 @@
       pluginsDir = "${agentsDir}/_plugins";
       sharedDir = "${agentsDir}/_shared";
 
+      # stencil's plugin from the store: both skills, the UserPromptSubmit
+      # hook and the MCP server, all pointing at the packaged binary.
+      stencilPlugin = "${my.pkgs.stencil}/share/claude-plugin/stencil";
+
       mkClaude =
         name: plugins:
         let
-          pluginFlags = lib.concatMapStringsSep " " (p: "--plugin-dir ${pluginsDir}/${p}") plugins;
+          pluginFlags = lib.concatMapStringsSep " " (p: "--plugin-dir ${p}") plugins;
         in
         pkgs.writeShellScriptBin name ''
           exec ${my.pkgs.claude-code}/bin/claude --allow-dangerously-skip-permissions \
@@ -25,10 +29,14 @@
             "$@"
         '';
 
-      claude = mkClaude "claude" [ "normal" ];
+      claude = mkClaude "claude" [
+        "${pluginsDir}/normal"
+        stencilPlugin
+      ];
       claudeh = mkClaude "claudeh" [
-        "normal"
-        "hours"
+        "${pluginsDir}/normal"
+        "${pluginsDir}/hours"
+        stencilPlugin
       ];
       claudes = pkgs.writeShellScriptBin "claudes" ''
         settings="$HOME/.claude/settings.json"
@@ -52,6 +60,7 @@
         ${my.pkgs.claude-code}/bin/claude --allow-dangerously-skip-permissions \
           --settings "$overlay" \
           --plugin-dir ${pluginsDir}/normal \
+          --plugin-dir ${stencilPlugin} \
           "$@"
       '';
 
