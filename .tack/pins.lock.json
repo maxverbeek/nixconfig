@@ -52,25 +52,25 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/barbell",
     "ref": "HEAD",
-    "rev": "5364f199ef6e0ccfb2431e200a9767025cb26037",
-    "narHash": "sha256-Ru1GGsncXG+gZvZ4b0TsU2nPzANbMuwy3msjHzXCkFU=",
-    "lastModified": 1796547545
+    "rev": "3eacfa4c2ae4a145a66f0834dd3a62b3bb05a675",
+    "narHash": "sha256-WGnUdbA1MVZqJvhOoBxjBXMeSd0IZbMicH1JV+68la0=",
+    "lastModified": 1797172434
   },
   "breadhero": {
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/breadhero",
     "ref": "HEAD",
-    "rev": "855414de6c7ff40e28b467b289d821f883e157ca",
-    "narHash": "sha256-ofoEmMQ0b98xBec+TpzfkzpEM32wSeJfW0IHPEPFt9w=",
-    "lastModified": 1796547934
+    "rev": "1a560b66576dc4812e30a209e1e00bdf8040b4f8",
+    "narHash": "sha256-wJq6Lv+65HPfIAHAQfziamzVvj8PxqT3LJRdkbDTenI=",
+    "lastModified": 1797172629
   },
   "clankertyper": {
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/clankertyper",
     "ref": "HEAD",
-    "rev": "5cc565ba8af2bb2ef48de61768819549758808dd",
-    "narHash": "sha256-LR47mw7K6ddoYI2ssvWdkmGGoX284iK/rxgQXb7aYfQ=",
-    "lastModified": 1796547717
+    "rev": "8b6bd3728e8d0f07e51354f166c7fede8d424688",
+    "narHash": "sha256-zN2HxfSQ/WHqNqcfUGYFVezP4L9TaYri8yFHbjANLss=",
+    "lastModified": 1797172454
   },
   "claude-code": {
     "type": "github",
@@ -106,9 +106,9 @@
     "type": "github",
     "owner": "maxverbeek",
     "repo": "copd",
-    "rev": "0ca4232f187949b11ff8f95d51b0f35865a923e4",
-    "narHash": "sha256-Q8AUIjVkwq3gQklZEN1gfxUbnbL1nKA4SCnJC53gh9Q=",
-    "lastModified": 1796547480,
+    "rev": "a21b961be3693d6704fd732884aeecb1402fdc86",
+    "narHash": "sha256-F1DQXG/CwSc4HehkBuoPev9YDyMakX1mCd/YuZrEgFs=",
+    "lastModified": 1797172314,
     "public": true
   },
   "disko": {
@@ -142,18 +142,18 @@
     "type": "github",
     "owner": "maxverbeek",
     "repo": "gitlab-reviewer",
-    "rev": "435514a01d1f7e1989151549b8e3a10766d2c0ae",
-    "narHash": "sha256-VVKcOmpy8+TZXDbkHW8/jEx5xy36suUMfrJ3eea1OPM=",
-    "lastModified": 1796547508,
+    "rev": "ba4015f4102e10ebfd36a5847bdedd473a9dccb1",
+    "narHash": "sha256-T+/TQEjurWj2De7nD7HBIrSrjn6QkPlzhjMl8yYGXJ0=",
+    "lastModified": 1797172366,
     "public": true
   },
   "huurhunter": {
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/huurhunter",
     "ref": "HEAD",
-    "rev": "c2d0c14ba049d7552aeebe42f1665a5a87b610de",
-    "narHash": "sha256-kemNdJS9vYSW5HuKcyz8b92a8m2p+Y+rcuYfuarHQDA=",
-    "lastModified": 1796670828
+    "rev": "b30db93535aceed1a02c03f598254d0babd027f0",
+    "narHash": "sha256-tyJQnKNATALHHj7Iyw4IP5qnIlgJrGSpNEpF/kGWIdY=",
+    "lastModified": 1797172310
   },
   "mictap": {
     "type": "git",
@@ -176,9 +176,9 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/reviewr",
     "ref": "HEAD",
-    "rev": "190dd1c0eee637b38c040fe7e7a051658b6cc7bd",
-    "narHash": "sha256-kx6dwRrjhaWLvH1Y5Ahb97/pZIsZXCLdZteqmAl4IkU=",
-    "lastModified": 1796723152
+    "rev": "1deb40006e0b2b29fae6da389d074797ff94542f",
+    "narHash": "sha256-RoKDox687NwAVfWB2RU1YpQui9xV3Fcd+OclBjWDOv4=",
+    "lastModified": 1796723367
   },
   "stalker": {
     "type": "git",
@@ -192,9 +192,9 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/stencil",
     "ref": "HEAD",
-    "rev": "3d83a653070d31c403963d6a97526bee79f5f625",
-    "narHash": "sha256-I276IirGi822veCZmogP4eLTttw+X3465XcQY105izw=",
-    "lastModified": 1797506886
+    "rev": "08be451603f246d864758d64b221dda8f778e3b8",
+    "narHash": "sha256-OTiZBZctCNWYPxoUuAlDzPDeVLUbEMKbc6/UJh1ysF4=",
+    "lastModified": 1797522295
   },
   "unstable": {
     "type": "github",
@@ -235,9 +235,9 @@
     "type": "github",
     "owner": "maxverbeek",
     "repo": "xtee",
-    "rev": "abe63b367e0ca1844227ecd746a742108606b9ea",
-    "narHash": "sha256-o2yEXyMqaPk/sv0yHfq5btSLPmOb+mvjD76TFFtrvsE=",
-    "lastModified": 1796547475,
+    "rev": "aea11d1b4ccf13d5bc8d45ded70b50a4102ea079",
+    "narHash": "sha256-mv+BDDHyCpWk8BnmMl/z7ofZG8REwhuEituRKjWQkTg=",
+    "lastModified": 1797172332,
     "public": true
   },
   "zen-browser": {
