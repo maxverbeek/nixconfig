@@ -108,9 +108,7 @@
         nix-index
         nomad
         ngrok
-        # Upstream 1.15.1 bundles Electron 43; on 45 a frameless app:// request
-        # throws in the main process on every launch. Drop once they match.
-        (obsidian.override { electron = electron_43; })
+        obsidian
         openssl
         openvpn
         patchelf
