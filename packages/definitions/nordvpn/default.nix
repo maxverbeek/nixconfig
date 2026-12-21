@@ -24,11 +24,11 @@
 
 stdenv.mkDerivation (finalAttrs: {
   pname = "nordvpn";
-  version = "5.2.0";
+  version = "6.2.1";
 
   src = fetchurl {
     url = "https://repo.nordvpn.com/deb/nordvpn/debian/pool/main/n/nordvpn/nordvpn_${finalAttrs.version}_amd64.deb";
-    hash = "sha256-mFBwH1iedC5NksQ+7h8hiCYt23H0DlRT06KteVA9uJs=";
+    hash = "sha256-nZBo88g9g5WXtyS2uTNZ8K4G5132APHNYBwv4CjLFz4=";
   };
 
   nativeBuildInputs = [

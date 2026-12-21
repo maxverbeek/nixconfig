@@ -59,6 +59,7 @@
           KillMode = "process";
           Restart = "always";
           RestartSec = 5;
+          RestartKillSignal = "SIGUSR1";
           Group = "nordvpn";
           RuntimeDirectory = "nordvpn";
           RuntimeDirectoryMode = "0750";
