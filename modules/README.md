@@ -58,6 +58,25 @@ Rules of thumb:
 - Namespaces are a closed list. Adding one is a change to `docs/structure.md`
   and `docs/wiring.md`, not a directory you create in passing.
 
+## Configure modules, not hosts
+
+Hosts receive modules; modules keep the configuration. A host only says which
+modules it gets. What those modules do is decided in the module, once, for
+every host that imports it.
+
+Configuration written on a host is a hack. When something is missing on one
+machine (a package, an option, a service a tool needs), do not add it to that
+host. Find the module the thing belongs to and fix it there, so every host
+with that module gets the fix.
+
+- `nh` on the VPS could not diff a remote switch because `dix` was missing
+  there. `dix` belongs to how Nix is set up, so it went into `system/nix.nix`,
+  not into `hosts/scopecreep`.
+- No module fits: write the leaf and import it, through a collection when more
+  than one host wants it.
+- What is left on a host is what only that machine can know: its disks, boot,
+  hardware and `stateVersion`.
+
 ## Where things come from
 
 - Repo packages: `my.pkgs.<name>` (`packages/definitions/`), wrapped programs

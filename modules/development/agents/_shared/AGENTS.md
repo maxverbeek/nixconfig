@@ -85,6 +85,9 @@ from other GitLab groups (e.g. `legal-mike/<repo>`) live at
 
 ## Nix specifics
 
+- In `~/nixconfig`, configure modules, not hosts: a missing package or option is
+  fixed in the module it belongs to, never with per-host config. See
+  `modules/README.md`.
 - Never edit files under `/nix/store` — they are read-only by design.
   If something there looks wrong, the fix belongs in `~/nixconfig`.
 - `~/.claude/settings.json` is deliberately NOT Nix-managed; it is a real
