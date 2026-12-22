@@ -61,6 +61,8 @@
       # only exists while max is logged in over ssh.
       users.users.max.linger = true;
 
+      age.identityPaths = [ "/var/lib/agenix/key.txt" ];
+
       users.users.max.openssh.authorizedKeys.keys = [
         (import ../../../publickeys.nix).max
       ];

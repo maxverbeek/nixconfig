@@ -29,8 +29,8 @@
       };
       boot.kernelPackages = pkgs.linuxPackages_latest;
 
-      # No sshd here, so agenix decrypts with max's own key instead of a host key.
-      age.identityPaths = [ "/home/max/.ssh/id_ed25519" ];
+      # agenix decrypts with max's own key instead of a host key.
+      age.identityPaths = [ "/home/max/.config/age/key.txt" ];
       age.secrets.nordlynx-key.file = my.secrets.nordlynx-key.file;
       my.nordlynx = {
         enable = true;
