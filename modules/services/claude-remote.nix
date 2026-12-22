@@ -44,5 +44,42 @@
           RestartSec = 30;
         };
       };
+
+      # The nightly upgrade may reboot; without this the Herdr server is gone until someone
+      # starts it by hand.
+      systemd.user.services.herdr-server = {
+        description = "Herdr server";
+        wantedBy = [ "default.target" ];
+        serviceConfig = {
+          ExecStart = "${my.pkgs.wrapped.herdr}/bin/herdr server";
+          Restart = "always";
+          RestartSec = 10;
+        };
+      };
+
+      # Herdr restores its panes as empty shells. Ordered after the server, so it is stopped
+      # first at shutdown and its last record still holds every agent.
+      systemd.user.services.herdr-agents = {
+        description = "Resume the Claude sessions of Herdr panes after a boot";
+        wantedBy = [ "default.target" ];
+        after = [ "herdr-server.service" ];
+        partOf = [ "herdr-server.service" ];
+        serviceConfig = {
+          ExecStart = lib.getExe (
+            pkgs.writeShellApplication {
+              name = "herdr-agents";
+              runtimeInputs = [
+                my.pkgs.wrapped.herdr
+                pkgs.jq
+                pkgs.gnugrep
+                pkgs.systemd
+              ];
+              text = builtins.readFile ./herdr-agents.sh;
+            }
+          );
+          Restart = "always";
+          RestartSec = 10;
+        };
+      };
     };
 }
