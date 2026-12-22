@@ -46,11 +46,13 @@
       };
 
       # The nightly upgrade may reboot; without this the Herdr server is gone until someone
-      # starts it by hand.
+      # starts it by hand. Skipped while a server started by hand is running: there can be
+      # only one, and a failing start would be retried forever.
       systemd.user.services.herdr-server = {
         description = "Herdr server";
         wantedBy = [ "default.target" ];
         serviceConfig = {
+          ExecCondition = "${pkgs.runtimeShell} -c '! ${my.pkgs.wrapped.herdr}/bin/herdr workspace list > /dev/null 2>&1'";
           ExecStart = "${my.pkgs.wrapped.herdr}/bin/herdr server";
           Restart = "always";
           RestartSec = 10;
