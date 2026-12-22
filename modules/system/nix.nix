@@ -19,5 +19,7 @@
 
       programs.nix-ld.enable = true;
       programs.nh.enable = true;
+      # nh diffs a remote switch with the target's own dix.
+      environment.systemPackages = [ pkgs.dix ];
     };
 }
