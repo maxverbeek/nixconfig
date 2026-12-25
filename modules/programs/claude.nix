@@ -24,6 +24,13 @@
           pluginFlags = lib.concatMapStringsSep " " (p: "--plugin-dir ${p}") plugins;
         in
         pkgs.writeShellScriptBin name ''
+          # A program that asks for restricted mode (reviewr) gets plain claude:
+          # restricted mode refuses the skip-permissions flag, and wants no plugins.
+          for arg in "$@"; do
+            if [[ "$arg" == --restricted ]]; then
+              exec ${my.pkgs.claude-code}/bin/claude "$@"
+            fi
+          done
           exec ${my.pkgs.claude-code}/bin/claude --allow-dangerously-skip-permissions \
             ${pluginFlags} \
             "$@"
