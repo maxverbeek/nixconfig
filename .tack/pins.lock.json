@@ -52,9 +52,9 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/barbell",
     "ref": "HEAD",
-    "rev": "507380c586d635e711a17c1b067a28c4cccd7ec5",
-    "narHash": "sha256-ZGgInKbo8+t6z/hDNxfUuhNVup4NTX5N6ubupypH/RY=",
-    "lastModified": 1798356323
+    "rev": "9780c76df0bf0685831f840803df096e725f9a4c",
+    "narHash": "sha256-SMJIy32tY00FVkcwM0RHA0raLtDEvflWGeXu97xc5Dc=",
+    "lastModified": 1798570776
   },
   "breadhero": {
     "type": "git",
