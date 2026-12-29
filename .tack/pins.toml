@@ -98,7 +98,7 @@ url = "git+ssh://git@github.com/maxverbeek/huurhunter"
 url = "git+ssh://git@github.com/maxverbeek/mictap"
 
 [inputs.max.reviewr]
-url = "git+ssh://git@github.com/maxverbeek/reviewr"
+url = "git+ssh://git@github.com/maxverbeek/reviewr?ref=feat/map"
 type = "fetch"
 
 [inputs.max.stalker]
