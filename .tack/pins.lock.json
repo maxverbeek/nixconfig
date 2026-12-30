@@ -192,9 +192,9 @@
     "type": "git",
     "url": "ssh://git@github.com/maxverbeek/stencil",
     "ref": "HEAD",
-    "rev": "96979be9605cd4677437e806cdf9bba1db9c6dc3",
-    "narHash": "sha256-AzMyrz8Cmruum/lOpv8yn0AaBpbNFYkp91encFNB6GI=",
-    "lastModified": 1797607097
+    "rev": "a2e5d44f4521de57ee45530e69553ae1293126fb",
+    "narHash": "sha256-S2GKVzbgNhgOgzVYHDWnLGje1KGVbew2Th0yqfdMFdk=",
+    "lastModified": 1798647133
   },
   "unstable": {
     "type": "github",
